@@ -57,3 +57,8 @@ On Android 9 or later, open the game once, then long-press its icon and choose *
 Select **Copy report** or **Export report**. Reports stay on your device until you share them. They include the app version, device model, Android version, CPU architectures, recent activity transitions and the latest recorded failure. Android 11 or later may also provide a native crash or freeze reason.
 
 Review the report before [opening an issue](https://github.com/mustaqeemtariq/spiderman-ultimate-power-revived/issues). Include the chapter, mission, suit and what you were doing when the problem occurred.
+
+## Credits
+
+- Gameloft developed the original *Spider-Man: Ultimate Power*.
+- Spider-Man and related characters belong to Marvel.
