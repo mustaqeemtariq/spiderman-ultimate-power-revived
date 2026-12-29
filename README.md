@@ -34,8 +34,6 @@ I rebuilt the native helper library for ARM64. Android compiles the game code on
 |:---:|:---:|
 | [![Spider-Man running toward the antidote](screenshots/antidote.jpg)](screenshots/antidote.jpg) | [![Pause menu with sound, music, Help and Main Menu controls](screenshots/pause.jpg)](screenshots/pause.jpg) |
 
-I captured these screenshots on an Android 17 phone running [v0.1.1](https://github.com/mustaqeemtariq/spiderman-ultimate-power-revived/releases/tag/v0.1.1).
-
 ## Install
 
 1. On an ARM64 Android phone, open the [latest release](https://github.com/mustaqeemtariq/spiderman-ultimate-power-revived/releases/latest) and download **spiderman-ultimate-power.apk** under **Assets**.
