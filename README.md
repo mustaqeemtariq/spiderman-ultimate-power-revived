@@ -20,7 +20,9 @@ Pick a suit on the home screen to see its ability. You can earn currency through
 
 ### Survival and weekly challenges
 
-Complete five Easy missions in Chapter 1 to unlock Survival. The leaderboard shows your own best score. Use the reward button to see your weekly goal. Win three missions to earn 5,000 coins. The challenge resets on Monday.
+Complete five Easy missions in Chapter 1 to unlock Survival. The red badge on the running icon shows how many daily quest rewards are left. It starts at three and drops by one for each reward you earn. Tap the icon to see your quests and progress.
+
+The leaderboard shows your own best score. Use the reward button to see your weekly goal. Win three missions to earn 5,000 coins. The challenge resets on Monday.
 
 Former social challenges use your own scores. You don’t need a Facebook account, a Gameloft login or a connection to the original servers.
 
