@@ -14,7 +14,9 @@ I brought Gameloft’s Android game back to modern 64-bit phones. Run across New
 
 ### Suits, upgrades and VIP
 
-Pick a suit on the home screen to see its ability. You can earn currency through play or claim a free ISO-8 pack in the shop. Suits and power-ups still cost in-game currency, so you can decide when to unlock them. Claim the largest ISO-8 pack to activate VIP and get 20% off eligible power-ups and revives.
+Pick a suit on the home screen to see its ability. All ISO-8 packs are free in the shop. You can spend ISO-8 to unlock suits like Miles Morales and Iron Spider. Other suits unlock through chapter progress or mission rewards.
+
+You can also earn currency through play and spend it on power-ups. Claim the largest ISO-8 pack to activate VIP and get 20% off eligible power-ups and revives.
 
 [![The suit selection screen with Spider-Man and four locked costumes](screenshots/suits.jpg)](screenshots/suits.jpg)
 
