@@ -31,6 +31,9 @@ Former social challenges use your own scores. You don’t need a Facebook accoun
 ### Graphics and performance
 
 I rebuilt the native helper library for ARM64. Android compiles the game code on your phone. The renderer uses full-color textures and requests 4× anti-aliasing when supported. The game keeps its original 32 FPS target because movement and timers depend on the frame rate.
+On Android 9 and later, the game gives the graphics thread display priority and aligns frame submission with the display refresh cycle.
+
+Sound effects play on a separate thread to reduce gameplay stutter. The release requires Android 5.0 or newer.
 
 | Collecting the antidote | Pause controls |
 |:---:|:---:|
