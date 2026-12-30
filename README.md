@@ -42,6 +42,12 @@ I rebuilt the native helper library for ARM64. Android compiles the game code on
 
 **Updating?** Install over your existing Revived build to keep your save. Android requires matching signatures. If you have the original Gameloft app or a differently signed build, Android may reject the update. Uninstalling or clearing storage deletes local progress.
 
+## Display settings
+
+Starting with [v0.1.3](https://github.com/mustaqeemtariq/spiderman-ultimate-power-revived/releases/tag/v0.1.3), you can play at the game's original 800 × 480 proportions. On Android 9 or later, open the game once, then long-press its icon on a launcher that supports app shortcuts.
+
+Choose **Display settings → Original (5:3)** to keep the picture centered without stretching. Black bars fill any extra space. Choose **Full screen** to return to the default. The game remembers your choice.
+
 ## Update notifications
 
 On Android 13 or later, choose **Allow** to receive update alerts. You can decline and keep playing offline. To change your choice, open **App info → Notifications** and reopen the game.
